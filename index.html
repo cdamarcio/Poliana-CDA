@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamô Acessórios - Conceição do Araguaia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p>🚚 Entrega GRÁTIS em Conceição do Araguaia | 📱 WhatsApp: (94) XXXXX-XXXX</p>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <a href="#" class="logo">
+                    <h1>MAMÔ</h1>
+                    <span>ACESSÓRIOS</span>
+                </a>
+
+                <!-- Search -->
+                <div class="search-box">
+                    <input type="text" placeholder="Buscar acessórios...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+
+                <!-- Icons -->
+                <div class="header-icons">
+                    <a href="#" class="icon-btn"><i class="far fa-user"></i></a>
+                    <a href="#" class="icon-btn"><i class="far fa-heart"></i></a>
+                    <a href="#" class="icon-btn cart-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                        <span class="cart-count">0</span>
+                    </a>
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav" id="mainNav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#" class="active">Início</a></li>
+                <li class="dropdown">
+                    <a href="#">Categorias <i class="fas fa-chevron-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#brincos">Brincos</a></li>
+                        <li><a href="#colares">Colares</a></li>
+                        <li><a href="#pulseiras">Pulseiras</a></li>
+                        <li><a href="#aneis">Anéis</a></li>
+                        <li><a href="#bolsas">Bolsas</a></li>
+                    </ul>
+                </li>
+                <li><a href="#lancamentos">Lançamentos</a></li>
+                <li><a href="#promocoes">Promoções</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Nova Coleção Verão</h2>
+            <p>Acessórios exclusivos para realçar sua beleza</p>
+            <a href="#produtos" class="btn-primary">Ver Coleção</a>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">Categorias</h2>
+            <div class="categories-grid">
+                <a href="#brincos" class="category-card">
+                    <div class="category-img" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                        <i class="fas fa-gem"></i>
+                    </div>
+                    <h3>Brincos</h3>
+                </a>
+                <a href="#colares" class="category-card">
+                    <div class="category-img" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                        <i class="fas fa-circle"></i>
+                    </div>
+                    <h3>Colares</h3>
+                </a>
+                <a href="#pulseiras" class="category-card">
+                    <div class="category-img" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                        <i class="fas fa-ring"></i>
+                    </div>
+                    <h3>Pulseiras</h3>
+                </a>
+                <a href="#aneis" class="category-card">
+                    <div class="category-img" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <i class="far fa-circle"></i>
+                    </div>
+                    <h3>Anéis</h3>
+                </a>
+                <a href="#bolsas" class="category-card">
+                    <div class="category-img" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Bolsas</h3>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products -->
+    <section class="products" id="produtos">
+        <div class="container">
+            <h2 class="section-title">Destaques</h2>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-badge">Novo</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/f093fb/ffffff?text=Brinco+Floral" alt="Brinco Floral">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Brinco Floral Dourado</h3>
+                        <p class="product-category">Brincos</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 49,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Brinco Floral Dourado', 49.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-badge sale">-20%</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/4facfe/ffffff?text=Colar+Perolas" alt="Colar Pérolas">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Colar de Pérolas</h3>
+                        <p class="product-category">Colares</p>
+                        <div class="product-price">
+                            <span class="old-price">R$ 89,90</span>
+                            <span class="current-price">R$ 71,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Colar de Pérolas', 71.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/43e97b/ffffff?text=Pulseira+Couro" alt="Pulseira Couro">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Pulseira de Couro</h3>
+                        <p class="product-category">Pulseiras</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 39,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Pulseira de Couro', 39.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-badge">Novo</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/fa709a/ffffff?text=Anel+Cristal" alt="Anel Cristal">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Anel Cristal Rosa</h3>
+                        <p class="product-category">Anéis</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 59,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Anel Cristal Rosa', 59.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/a8edea/ffffff?text=Bolsa+Tiracolo" alt="Bolsa Tiracolo">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bolsa Tiracolo</h3>
+                        <p class="product-category">Bolsas</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 129,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Bolsa Tiracolo', 129.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-badge sale">-30%</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/f5576c/ffffff?text=Conjunto+Festa" alt="Conjunto Festa">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Conjunto Festa</h3>
+                        <p class="product-category">Conjuntos</p>
+                        <div class="product-price">
+                            <span class="old-price">R$ 149,90</span>
+                            <span class="current-price">R$ 104,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Conjunto Festa', 104.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-badge">Novo</div>
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/667eea/ffffff?text=Brinco+Argola" alt="Brinco Argola">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Brinco Argola Dourada</h3>
+                        <p class="product-category">Brincos</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 35,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Brinco Argola Dourada', 35.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/f093fb/ffffff?text=Colar+Coracao" alt="Colar Coração">
+                        <div class="product-actions">
+                            <button class="btn-quickview"><i class="far fa-eye"></i></button>
+                            <button class="btn-wishlist"><i class="far fa-heart"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Colar Coração Prata</h3>
+                        <p class="product-category">Colares</p>
+                        <div class="product-price">
+                            <span class="current-price">R$ 69,90</span>
+                        </div>
+                        <button class="btn-add-cart" onclick="addToCart('Colar Coração Prata', 69.90)">
+                            <i class="fas fa-shopping-bag"></i> Adicionar
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-truck"></i>
+                    <h3>Entrega Rápida</h3>
+                    <p>Em Conceição do Araguaia</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Compra Segura</h3>
+                    <p>Pagamento protegido</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-undo"></i>
+                    <h3>Troca Fácil</h3>
+                    <p>7 dias para trocar</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>Atendimento</h3>
+                    <p>WhatsApp direto</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/5594XXXXXXXXX" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="footer" id="contato">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3>MAMÔ ACESSÓRIOS</h3>
+                    <p>Moda atemporal para mulheres com estilo próprio. Presente em Conceição do Araguaia com entrega em todo o município.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Categorias</h4>
+                    <ul>
+                        <li><a href="#">Brincos</a></li>
+                        <li><a href="#">Colares</a></li>
+                        <li><a href="#">Pulseiras</a></li>
+                        <li><a href="#">Anéis</a></li>
+                        <li><a href="#">Bolsas</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Atendimento</h4>
+                    <ul>
+                        <li><a href="#">Sobre Nós</a></li>
+                        <li><a href="#">Como Comprar</a></li>
+                        <li><a href="#">Entregas</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Fale Conosco</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contato</h4>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> Conceição do Araguaia, PA</li>
+                        <li><i class="fas fa-phone"></i> (94) XXXXX-XXXX</li>
+                        <li><i class="fas fa-envelope"></i> contato@mamoacessorios.com.br</li>
+                        <li><i class="fas fa-clock"></i> Seg-Sex: 9h às 18h</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Mamô Acessórios - Conceição do Araguaia. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Seu Carrinho</h3>
+                <button class="close-cart" onclick="closeCart()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <!-- Items will be added here dynamically -->
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">R$ 0,00</span>
+                </div>
+                <button class="btn-checkout" onclick="checkout()">
+                    Finalizar pelo WhatsApp
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
